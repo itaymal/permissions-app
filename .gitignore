@@ -1,9 +1,9 @@
 # Environment variables and secrets
-.env
+#.env
 .env.local
 .env.production
 .env.staging
-*.env
+config.example.env
 
 # Database files
 *.db
