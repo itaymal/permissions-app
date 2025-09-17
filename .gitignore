@@ -67,7 +67,7 @@ frontend/build/
 
 # GCP credentials
 service-account-key.json
-*.json
+tsconfig*
 credentials.json
 gcp-key.json
 
